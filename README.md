@@ -2,7 +2,7 @@
 
 I'm a licensed counselor (LPCC, LADC) in Minnesota, with international medical training and earlier work in psychiatry. Now I'm adding data science, with an MS in progress at the University of Pittsburgh.
 
-I've always been drawn to complex systems, diagnostics, language and human behavior. I want to use data and AI to support clinical decisions, improve mental health workflows.  I'm most at home with problems where the ground truth is hard to find.
+I've always been drawn to complex systems, diagnostics, language and human behavior. I want to use data and AI to support clinical decisions and improve mental health workflows.  I'm most at home with problems where the ground truth is hard to find.
 
 **Interests:** NLP in mental health, data-informed clinical workflows, predictive modeling of mental health data
 
