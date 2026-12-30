@@ -11,8 +11,15 @@ I've always been drawn to complex systems, diagnostics, language and human behav
 - [IBM Data Science Capstone](https://github.com/KatyaMak/IBM_Capstone): predicting SpaceX Falcon 9 first-stage landings
 - [The Alchemist's Algebra](https://katyamak.github.io/Alchemist_Algebra/): the math behind data science, told as an illuminated manuscript
 
-**Methods:** statistical modeling, machine learning, NLP
+**Programming languages:** Python, SQL
 
-**Programming languages:** Python (pandas, scikit-learn, spaCy), SQL
+**Python libraries:** numpy, pandas, matplotlib, seaborn, scipy, statsmodels, scikit-learn, NLTK, spaCy, networkx
+
+**Methods**
+- Exploratory data analysis and visualization
+- Statistical modeling: linear and logistic regression, time series (ARIMA), Monte Carlo simulation
+- Machine learning: classification (k-NN, decision trees, ensembles), clustering (k-means, DBSCAN), dimensionality reduction (PCA)
+- Model evaluation: cross-validation, classification and regression metrics
+- NLP: text classification, topic modeling, sentiment analysis
 
 **Human languages:** English, Russian, Belarusian. I also read and understand French, Polish, Lithuanian and Ukrainian.
