@@ -7,6 +7,7 @@ I've always been drawn to complex systems, diagnostics, language and human behav
 **Interests:** NLP in mental health, data-informed clinical workflows, predictive modeling of mental health data
 
 **Projects**
+- [Spotify Popularity EDA](https://github.com/KatyaMak/EDA_Spotify_Popularity): what goes with song popularity, with rock as the exception
 - [IBM Data Science Capstone](https://github.com/KatyaMak/IBM_Capstone): predicting SpaceX Falcon 9 first-stage landings
 - [The Alchemist's Algebra](https://katyamak.github.io/Alchemist_Algebra/): the math behind data science, told as an illuminated manuscript
 
