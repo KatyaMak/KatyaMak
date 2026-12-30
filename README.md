@@ -7,10 +7,12 @@ I've always been drawn to complex systems, diagnostics, language and human behav
 **Interests:** NLP in mental health, data-informed clinical workflows, predictive modeling of mental health data
 
 **Projects**
+- [Six Weeks of Tweets](https://github.com/KatyaMak/NLP_Tweets_Six_Weeks): topics, names and sentiment in 45,000 tweets, and where the sentiment labels came from
 - [Spotify Popularity EDA](https://github.com/KatyaMak/EDA_Spotify_Popularity): what goes with song popularity, with rock as the exception
 - [IBM Data Science Capstone](https://github.com/KatyaMak/IBM_Capstone): predicting SpaceX Falcon 9 first-stage landings
 
 **Visuals**
+- [Universe NLP](https://katyamak.github.io/NLP_Tweets_Six_Weeks/universe-nlp/): seven worlds, one question: what is a text, for a tool?
 - [The Alchemist's Algebra](https://katyamak.github.io/Alchemist_Algebra/): the math behind data science, told as an illuminated manuscript
 - [DS Visuals](https://katyamak.github.io/DS_Visuals/): maps, galaxies and other instruments made to understand data science
 
