@@ -13,6 +13,7 @@ I've always been drawn to complex systems, diagnostics, language and human behav
 
 **Visuals**
 - [Universe NLP](https://katyamak.github.io/NLP_Tweets_Six_Weeks/universe-nlp/): seven worlds, one question: what is a text, for a tool?
+- [Universe 2120](https://katyamak.github.io/DS_Visuals/universe-2120/): predictive modeling, one galaxy per method
 - [The Alchemist's Algebra](https://katyamak.github.io/Alchemist_Algebra/): the math behind data science, told as an illuminated manuscript
 - [DS Visuals](https://katyamak.github.io/DS_Visuals/): maps, galaxies and other instruments made to understand data science
 
