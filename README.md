@@ -9,7 +9,10 @@ I've always been drawn to complex systems, diagnostics, language and human behav
 **Projects**
 - [Spotify Popularity EDA](https://github.com/KatyaMak/EDA_Spotify_Popularity): what goes with song popularity, with rock as the exception
 - [IBM Data Science Capstone](https://github.com/KatyaMak/IBM_Capstone): predicting SpaceX Falcon 9 first-stage landings
+
+**Visualizations**
 - [The Alchemist's Algebra](https://katyamak.github.io/Alchemist_Algebra/): the math behind data science, told as an illuminated manuscript
+- [DS_Visuals](https://katyamak.github.io/DS_Visuals/): maps, galaxies and other instruments made to understand data science
 
 **Programming languages:** Python, SQL
 
